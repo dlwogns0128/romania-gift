@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>루마니아에서 온 선물</title>
+<meta name="claude:search" content="봉투를 눌러 뒤집고 밀랍 봉인을 열면 안에 든 차 안내서 두 가지를 꺼내 볼 수 있는 온라인 편지 봉투 페이지예요. 짙은 초록 바탕에 삼색 항공우편 테두리, 린덴꽃 우표와 소인이 찍힌 봉투가 그려져 있어요. 각 안내서는 페이지 안에서 한 쪽씩 넘겨 보고 크게 보거나 이미지로 저장할 수 있어요. 디지털 편지, 전자 카드, 선물 봉투 같은 페이지예요.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="루마니아에서 가져온 작은 선물">
+<meta property="og:type" content="website">
+<meta property="og:title" content="루마니아에서 온 선물">
+<meta property="og:description" content="봉투를 열어 보세요">
+<meta property="og:url" content="https://dlwogns0128.github.io/romania-gift/">
+<meta property="og:image" content="https://dlwogns0128.github.io/romania-gift/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect width='20' height='20' rx='4' fill='%23163628'/%3E%3Cg fill='%23f6efbd'%3E%3Cellipse cx='10' cy='5.5' rx='2.8' ry='3.8'/%3E%3Cellipse cx='10' cy='5.5' rx='2.8' ry='3.8' transform='rotate(72 10 10)'/%3E%3Cellipse cx='10' cy='5.5' rx='2.8' ry='3.8' transform='rotate(144 10 10)'/%3E%3Cellipse cx='10' cy='5.5' rx='2.8' ry='3.8' transform='rotate(216 10 10)'/%3E%3Cellipse cx='10' cy='5.5' rx='2.8' ry='3.8' transform='rotate(288 10 10)'/%3E%3C/g%3E%3Ccircle cx='10' cy='10' r='2.2' fill='%23d3a93a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&family=Nanum+Pen+Script&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#163628;--deep:#0d2218;--paper:#fbf9f3;--ink:#1e2a23;--pen:#23314d;--light:#f3f0e4;--blue:#002b7f;--yel:#fcd116;--red:#ce1126;--green:#1f4a35}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--deep);color:var(--light);font:16px/1.55 "Gowun Dodum",system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--yel);outline-offset:4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.petals{position:fixed;inset:0;overflow:hidden;pointer-events:none;background:radial-gradient(120% 80% at 50% 18%,#22513b,var(--bg) 50%,var(--deep))}
+.p{position:absolute;top:0;opacity:.7;animation:fall linear infinite}
+@keyframes fall{from{transform:translate3d(0,-8vh,0) rotate(0)}to{transform:translate3d(var(--x),108vh,0) rotate(300deg)}}
+
+main{position:relative;min-height:100%;display:grid;grid-template-columns:minmax(0,1fr)}
+
+.scene{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;align-content:center;gap:18px;padding:clamp(56px,16vh,180px) 16px 40px;transition:opacity .45s,transform .45s}
+.scene.leave{opacity:0;transform:translateY(16px) scale(.97)}
+.wrap{width:min(600px,100%);container-type:inline-size}
+.env{position:relative;width:100%;aspect-ratio:1.6;perspective:1400px;transition:transform .8s ease}
+[data-step="2"] .env{transform:translateY(16%)}
+.flip{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.4,.1,.2,1)}
+[data-step="1"] .flip,[data-step="2"] .flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;-webkit-backface-visibility:hidden;backface-visibility:hidden;border-radius:6px;box-shadow:0 22px 44px rgba(0,0,0,.4)}
+.back{transform:rotateY(180deg);pointer-events:none}
+[data-step="1"] .back{pointer-events:auto}
+.scene:not([data-step="0"]) .front{pointer-events:none}
+
+.front{display:block;width:100%;height:100%;padding:0;border:0;cursor:pointer;text-align:start;background:repeating-linear-gradient(135deg,var(--blue) 0 14px,var(--paper) 14px 20px,var(--yel) 20px 34px,var(--paper) 34px 40px,var(--red) 40px 54px,var(--paper) 54px 60px)}
+.fp{position:absolute;inset:clamp(7px,1.7cqw,11px);background:var(--paper);border-radius:2px}
+.avion{position:absolute;left:7%;top:10%;background:var(--blue);color:#fff;font:700 2.7cqw/1 system-ui,sans-serif;padding:1.4cqw 2.2cqw;border-radius:2px}
+.stamp{position:absolute;right:6%;top:8%;width:17%}
+.pm{position:absolute;right:15%;top:24%;width:34%;color:rgba(30,40,78,.6)}
+.addr{position:absolute;left:10%;top:50%;font:7.6cqw/1.2 "Nanum Pen Script",cursive;color:var(--pen)}
+.addr span{display:block}
+.line{position:absolute;left:9%;right:34%;height:1px;background:rgba(35,49,77,.16)}
+
+.inner{position:absolute;inset:0;border-radius:6px;background:linear-gradient(#c9bfa9,#e0d9c9 62%)}
+.sheet{position:absolute;left:8%;right:8%;top:7%;bottom:7%;z-index:2;transition:transform .9s cubic-bezier(.3,.1,.2,1)}
+[data-step="2"] .sheet{transform:translateY(-62%);transition-delay:1.05s}
+.mini{position:absolute;inset:0;border-radius:4px;padding:4% 6%;font:3.6cqw/1.25 "Gowun Batang",serif;box-shadow:0 2px 8px rgba(0,0,0,.2);transition:transform .9s;transition-delay:inherit}
+.mini small{display:block;font:2.8cqw/1.3 "Gowun Dodum",sans-serif;opacity:.85}
+.m2{left:20%;background:linear-gradient(#27466b,#4f7590);color:var(--light)}
+.m1{right:20%;top:22%;background:linear-gradient(#f7d977,#eab64a);color:#3a2a08}
+[data-step="2"] .m1{transform:rotate(-5deg) translateX(-4%)}
+[data-step="2"] .m2{transform:rotate(4deg) translateX(4%)}
+.pocket{position:absolute;inset:0;width:100%;height:100%;z-index:3;clip-path:inset(0 round 6px)}
+.flap{position:absolute;left:0;top:0;width:100%;height:64%;z-index:4;transform-origin:top;transition:transform .7s ease,z-index 0s}
+.flap .fl{fill:#f4f0e6;transition:fill 0s}
+[data-step="2"] .flap{transform:rotateX(180deg);z-index:1;transition:transform .7s ease .35s,z-index 0s .7s}
+[data-step="2"] .flap .fl{fill:#d6cdb9;transition:fill 0s .7s}
+
+.seal{position:absolute;left:50%;top:58%;width:19%;aspect-ratio:1;transform:translate(-50%,-50%);z-index:5;padding:0;border:0;background:none;cursor:pointer;border-radius:50%}
+.seal .h{position:absolute;inset:0;transition:transform .55s cubic-bezier(.3,.6,.4,1),opacity .55s}
+.seal svg{display:block;width:100%;height:100%}
+.seal .l{clip-path:inset(0 50% 0 0)}
+.seal .r{clip-path:inset(0 0 0 50%)}
+[data-step="1"] .seal{animation:pulse 1.8s ease-in-out 1s infinite}
+@keyframes pulse{50%{scale:1.07}}
+[data-step="2"] .seal{pointer-events:none}
+[data-step="2"] .seal .l{transform:translate(-40%,30%) rotate(-30deg);opacity:0}
+[data-step="2"] .seal .r{transform:translate(40%,30%) rotate(30deg);opacity:0}
+
+.hint{margin:6px 0 0;min-height:1.6em;font-size:18px;text-align:center}
+.skip{background:none;border:0;color:rgba(243,240,228,.72);font-size:15px;text-decoration:underline;text-underline-offset:3px;min-height:44px;padding:0 12px;cursor:pointer}
+[data-step="2"] .skip{visibility:hidden}
+
+.inside{display:grid;grid-template-columns:minmax(0,1fr);place-items:center;padding:clamp(28px,7vh,80px) 16px 56px}
+.letter{width:min(880px,100%);background:var(--paper);color:var(--ink);border-radius:6px;padding:clamp(22px,4.5vw,48px);box-shadow:0 28px 60px rgba(0,0,0,.4);transform-origin:top;animation:unfold .7s cubic-bezier(.3,.1,.2,1) both}
+@keyframes unfold{from{opacity:0;transform:translateY(28px) scaleY(.9)}}
+.letter:focus{outline:none}
+.encl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:20px}
+.card{display:flex;flex-direction:column;background:#fff;border:1px solid #e6e0d2;border-radius:8px;overflow:hidden}
+.card svg{display:block;width:100%;height:auto;aspect-ratio:16/10}
+.txt{display:flex;flex-direction:column;gap:6px;flex:1;padding:18px 20px 22px}
+.ro{margin:0;font:15px/1.3 "Gowun Batang",serif;color:#86661b}
+.card h2{margin:0;font:700 clamp(23px,3vw,28px)/1.15 "Gowun Batang",serif}
+.d{margin:0 0 12px;color:#46524a}
+.btn{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 22px;border:0;border-radius:999px;background:var(--green);color:#fff;font-weight:700;cursor:pointer}
+.btn:hover{background:#143426}
+.again{margin-top:16px;background:none;border:0;color:var(--green);text-decoration:underline;text-underline-offset:3px;min-height:44px;padding:0;cursor:pointer}
+
+.reader{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;background:rgba(9,22,15,.97);color:var(--light)}
+.bar{flex:none;display:flex;align-items:center;gap:6px;padding:8px max(12px,env(safe-area-inset-right,0px)) 8px max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid rgba(243,240,228,.12)}
+.bar h2{flex:1;margin:0;font:700 17px/1.2 "Gowun Batang",serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.count{margin-inline-end:4px;font-size:15px;font-variant-numeric:tabular-nums;white-space:nowrap;color:rgba(243,240,228,.8)}
+.ib{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:44px;min-height:44px;padding:0 10px;border:0;border-radius:999px;background:rgba(243,240,228,.1);color:var(--light);font-size:15px;cursor:pointer}
+.ib:hover{background:rgba(243,240,228,.2)}
+.ib svg{width:20px;height:20px;flex:none}
+.ib[aria-pressed="true"]{background:var(--light);color:var(--deep)}
+.view{position:relative;flex:1;overflow:auto;overscroll-behavior:contain;padding:14px 16px 32px}
+.view:focus-visible{outline:2px solid rgba(243,240,228,.35);outline-offset:-2px}
+.tip{width:min(900px,100%);margin:0 auto 14px;font-size:15px;color:rgba(243,240,228,.78)}
+.pages{display:grid;gap:16px;width:min(900px,100%);margin:0 auto}
+.zoom .pages{width:min(1600px,200%);max-width:none}
+.zoom .tip{width:auto}
+.pages img{display:block;width:100%;height:auto;border-radius:3px;background:#e9e5da;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.end{margin:22px 0 0;text-align:center}
+@media (max-width:520px){#prev,#next{display:none}}
+
+@media (prefers-reduced-motion:reduce){
+  .petals .p{display:none}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="wax" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#f3c25a"/><stop offset=".55" stop-color="#d4952c"/><stop offset="1" stop-color="#a5651a"/></radialGradient>
+    <linearGradient id="honey" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8dc7e"/><stop offset="1" stop-color="#e9b445"/></linearGradient>
+    <linearGradient id="stampG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d977"/><stop offset="1" stop-color="#eab64a"/></linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d3a62"/><stop offset="1" stop-color="#93b3c6"/></linearGradient>
+  </defs>
+  <symbol id="bloom" viewBox="0 0 20 20">
+    <g style="fill:var(--fl,#f6efbd)">
+      <ellipse cx="10" cy="5" rx="3.3" ry="4.6"/>
+      <ellipse cx="10" cy="5" rx="3.3" ry="4.6" transform="rotate(72 10 10)"/>
+      <ellipse cx="10" cy="5" rx="3.3" ry="4.6" transform="rotate(144 10 10)"/>
+      <ellipse cx="10" cy="5" rx="3.3" ry="4.6" transform="rotate(216 10 10)"/>
+      <ellipse cx="10" cy="5" rx="3.3" ry="4.6" transform="rotate(288 10 10)"/>
+    </g>
+    <circle cx="10" cy="10" r="2.6" style="fill:var(--fc,#d3a93a)"/>
+  </symbol>
+  <symbol id="tei" viewBox="0 0 100 120">
+    <path d="M50 46 C40 32 46 12 66 9 C78 7 89 5 97 2 C95 11 93 21 89 31 C81 47 63 54 50 46 Z" style="fill:var(--lf,#4c8a43)"/>
+    <path d="M50 46 Q70 30 96 3" style="fill:none;stroke:var(--lv,#2f6130);stroke-width:1.4"/>
+    <path d="M32 16 C40 14 45 38 45 60 C45 75 43 87 38 93 C33 87 30 74 29 60 C27 40 26 18 32 16 Z" style="fill:var(--br,#d3dc94)"/>
+    <path d="M32 19 Q38 55 38 90" style="fill:none;stroke:var(--bv,#a3ae62);stroke-width:1.2"/>
+    <path d="M37 54 C45 64 52 72 58 82 M58 82 L49 98 M58 82 L64 101 M58 82 L76 90" style="fill:none;stroke:var(--st,#8c8a3e);stroke-width:1.8;stroke-linecap:round"/>
+    <use href="#bloom" x="39" y="90" width="20" height="20"/>
+    <use href="#bloom" x="55" y="94" width="20" height="20"/>
+    <use href="#bloom" x="67" y="81" width="18" height="18"/>
+    <use href="#bloom" x="50" y="72" width="16" height="16"/>
+  </symbol>
+  <symbol id="sealS" viewBox="0 0 100 100">
+    <path transform="translate(1.5 3)" style="fill:rgba(0,0,0,.3)" d="M50 5 C62 3 71 9 79 12 C89 17 93 28 95 37 C98 49 96 60 93 69 C89 80 81 88 71 93 C61 97 48 98 37 95 C25 91 14 84 9 73 C4 62 3 50 6 39 C9 27 16 16 27 10 C35 6 43 6 50 5 Z"/>
+    <path fill="url(#wax)" d="M50 5 C62 3 71 9 79 12 C89 17 93 28 95 37 C98 49 96 60 93 69 C89 80 81 88 71 93 C61 97 48 98 37 95 C25 91 14 84 9 73 C4 62 3 50 6 39 C9 27 16 16 27 10 C35 6 43 6 50 5 Z"/>
+    <circle cx="50" cy="51" r="33" fill="none" stroke="#a7681b" stroke-width="2.4"/>
+    <circle cx="49.2" cy="50.2" r="33" fill="none" stroke="#f6cd70" stroke-width="1" opacity=".6"/>
+    <use href="#tei" x="27" y="22" width="46" height="56" style="--lf:#b87a1f;--lv:#8c560f;--br:#c98d2b;--bv:#9c6417;--st:#94610f;--fl:#e3ac45;--fc:#a3670f"/>
+  </symbol>
+</svg>
+
+<div class="petals" id="petals" aria-hidden="true"></div>
+
+<main>
+  <h1 class="sr">루마니아에서 온 작은 선물</h1>
+
+  <section class="scene" id="scene" data-step="0">
+    <div class="wrap">
+      <div class="env">
+        <div class="flip">
+          <button class="face front" id="front" type="button" aria-label="루마니아에서 온 작은 선물. 눌러서 봉투 뒤집기">
+            <span class="fp">
+              <span class="avion">PRIN AVION</span>
+              <svg class="stamp" viewBox="-2 -2 104 128" aria-hidden="true">
+                <path class="perf" transform="translate(1.2 1.6)" fill="rgba(0,0,0,.18)"/>
+                <path class="perf" fill="#fff"/>
+                <rect x="7" y="7" width="86" height="110" fill="url(#stampG)"/>
+                <rect x="10" y="10" width="80" height="104" fill="none" stroke="#1f4a35" stroke-width=".8" opacity=".5"/>
+                <text x="50" y="24" text-anchor="middle" font-family="Gowun Batang, serif" font-weight="700" font-size="12" fill="#1f4a35">ROMÂNIA</text>
+                <use href="#tei" x="18" y="28" width="64" height="77"/>
+                <text x="50" y="111" text-anchor="middle" font-family="Gowun Batang, serif" font-size="8.5" fill="#1f4a35">Tilia · Tei</text>
+              </svg>
+              <svg class="pm" viewBox="0 0 150 64" aria-hidden="true" fill="none" stroke="currentColor">
+                <defs><path id="arc" d="M96.5 32 A21.5 21.5 0 0 1 139.5 32"/></defs>
+                <path d="M4 16 q8 -6 16 0 t16 0 t16 0 t16 0 t16 0 M4 28 q8 -6 16 0 t16 0 t16 0 t16 0 t16 0 M4 40 q8 -6 16 0 t16 0 t16 0 t16 0 t16 0 M4 52 q8 -6 16 0 t16 0 t16 0 t16 0 t16 0" stroke-width="1.6"/>
+                <circle cx="118" cy="32" r="29" stroke-width="1.6"/>
+                <circle cx="118" cy="32" r="18" stroke-width="1"/>
+                <text fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-weight="700" font-size="8.5"><textPath href="#arc" startOffset="50%" text-anchor="middle">ROMÂNIA</textPath></text>
+                <text x="118" y="31" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-weight="700" font-size="9.5" text-anchor="middle">XII</text>
+                <text x="118" y="42" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="8.5" text-anchor="middle">2026</text>
+              </svg>
+              <span class="line" style="top:63%"></span>
+              <span class="line" style="top:77%"></span>
+              <span class="addr" aria-hidden="true"><span>루마니아에서 온</span><span>작은 선물</span></span>
+            </span>
+          </button>
+
+          <div class="face back">
+            <div class="inner"></div>
+            <div class="sheet" aria-hidden="true">
+              <div class="mini m2">Ceaiuri românești<small>루마니아 차 설명</small></div>
+              <div class="mini m1">Ceai de Tei<small>린덴꽃차 리플릿</small></div>
+            </div>
+            <svg class="pocket" viewBox="0 0 160 100" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M0 0 L76 53 Q80 56 84 53 L160 0 V100 H0 Z" fill="#ebe6d9"/>
+              <path d="M0 100 L74 59 Q80 55.5 86 59 L160 100 Z" fill="#f5f2ea"/>
+              <path d="M0 0 L76 53 Q80 56 84 53 L160 0" fill="none" stroke="rgba(0,0,0,.1)" vector-effect="non-scaling-stroke"/>
+              <path d="M0 100 L74 59 Q80 55.5 86 59 L160 100" fill="none" stroke="rgba(0,0,0,.08)" vector-effect="non-scaling-stroke"/>
+            </svg>
+            <svg class="flap" viewBox="0 0 160 64" preserveAspectRatio="none" aria-hidden="true">
+              <path class="fl" d="M0 0 H160 L86 58 Q80 63 74 58 Z"/>
+              <path d="M0 0 L74 58 Q80 63 86 58 L160 0" fill="none" stroke="rgba(0,0,0,.12)" vector-effect="non-scaling-stroke"/>
+            </svg>
+            <button class="seal" id="seal" type="button" aria-label="밀랍 봉인을 눌러 봉투 열기">
+              <span class="h l"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#sealS"/></svg></span>
+              <span class="h r"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#sealS"/></svg></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="hint" id="hint" aria-live="polite">봉투를 눌러 뒤집어 보세요</p>
+    <button class="skip" id="skip" type="button">바로 열어보기</button>
+  </section>
+
+  <section class="inside" id="inside" hidden>
+    <div class="letter" id="letter" tabindex="-1">
+      <div class="encl">
+        <article class="card">
+          <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="린덴꽃 가지 그림">
+            <rect width="320" height="200" fill="url(#honey)"/>
+            <circle cx="250" cy="40" r="74" fill="#fbe7a6" opacity=".55"/>
+            <use href="#tei" x="104" y="12" width="150" height="180" opacity=".45" style="--lf:#d29a33;--lv:#d29a33;--br:#d29a33;--bv:#d29a33;--st:#d29a33;--fl:#d29a33;--fc:#d29a33"/>
+            <use href="#tei" x="96" y="2" width="150" height="180"/>
+            <use href="#bloom" x="40" y="40" width="16" height="16" style="--fl:#fff6cf"/>
+            <use href="#bloom" x="62" y="128" width="12" height="12" style="--fl:#fff6cf"/>
+            <use href="#bloom" x="268" y="140" width="14" height="14" style="--fl:#fff6cf"/>
+          </svg>
+          <div class="txt">
+            <p class="ro">Ceai de Tei · 8쪽</p>
+            <h2>린덴꽃차 리플릿</h2>
+            <p class="d">린덴꽃차와 린덴꿀 이야기, 그리고 루마니아 시인 에미네스쿠의 시에 담긴 린덴나무까지 담았어요.</p>
+            <button class="btn" type="button" data-doc="a">펼쳐 보기</button>
+          </div>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="눈 덮인 산과 불 켜진 오두막 그림">
+            <rect width="320" height="200" fill="url(#sky)"/>
+            <circle cx="262" cy="40" r="11" fill="#f5edd0"/>
+            <g fill="#fff" opacity=".7"><circle cx="30" cy="28" r="1.4"/><circle cx="84" cy="46" r="1.1"/><circle cx="140" cy="22" r="1.5"/><circle cx="196" cy="50" r="1.1"/><circle cx="228" cy="18" r="1.3"/><circle cx="300" cy="70" r="1.2"/></g>
+            <path d="M0 122 L42 84 L72 104 L112 60 L152 98 L192 74 L232 106 L272 66 L320 102 V200 H0 Z" fill="#6f8ea3"/>
+            <path d="M112 60 L101 70 L107 68 L112 73 L117 67 L123 70 Z M272 66 L261 76 L267 74 L272 78 L277 73 L283 75 Z M42 84 L34 91 L39 90 L43 93 L47 89 Z M192 74 L184 81 L189 80 L193 83 L197 79 Z" fill="#edf2f3"/>
+            <path d="M0 142 C40 122 72 112 112 126 C152 140 182 114 222 118 C262 122 292 134 320 128 V200 H0 Z" fill="#2e5a47"/>
+            <path d="M30 110 l-9 15 h18 Z M30 118 l-12 18 h24 Z M88 102 l-8 13 h16 Z M88 109 l-10 15 h20 Z M150 108 l-8 14 h16 Z M150 116 l-11 16 h22 Z M290 106 l-9 14 h18 Z M290 114 l-12 18 h24 Z" fill="#1d4132"/>
+            <path d="M0 170 C60 152 120 158 180 166 C230 172 282 160 320 164 V200 H0 Z" fill="#183528"/>
+            <circle cx="203" cy="162" r="16" fill="#ffd27a" opacity=".18"/>
+            <rect x="192" y="152" width="34" height="20" fill="#6e4529"/>
+            <rect x="221" y="139" width="5" height="10" fill="#3b2617"/>
+            <path d="M187 154 L209 137 L231 154 Z" fill="#3b2617"/>
+            <path d="M187 154 L209 137 L231 154" fill="none" stroke="#eef3f4" stroke-width="3" stroke-linejoin="round"/>
+            <rect x="198" y="158" width="9" height="8" fill="#ffd27a"/>
+            <rect x="213" y="159" width="7" height="13" fill="#4a2d18"/>
+            <path d="M100 120 l-13 20 h26 Z M100 132 l-16 22 h32 Z M100 145 l-19 20 h38 Z M300 128 l-11 17 h22 Z M300 138 l-14 18 h28 Z M300 148 l-17 18 h34 Z" fill="#0f281d"/>
+            <path d="M18 198 C24 182 36 176 50 178" stroke="#2c5a3a" stroke-width="2" fill="none"/>
+            <ellipse cx="42" cy="172" rx="10" ry="5" fill="#3f7a3a" transform="rotate(-20 42 172)"/>
+            <circle cx="30" cy="186" r="5" fill="#3a4f9c"/><circle cx="39" cy="191" r="5" fill="#33468c"/><circle cx="51" cy="186" r="4.5" fill="#c8283b"/><circle cx="57" cy="194" r="4.5" fill="#b8202f"/>
+            <g fill="#fff" opacity=".55"><circle cx="28.5" cy="184.5" r="1.3"/><circle cx="37.5" cy="189.5" r="1.3"/><circle cx="49.5" cy="184.5" r="1.2"/><circle cx="55.5" cy="192.5" r="1.2"/></g>
+          </svg>
+          <div class="txt">
+            <p class="ro">Ceaiuri românești · 6쪽</p>
+            <h2>루마니아 차 설명</h2>
+            <p class="d">숲 열매차, 산야초차, 린덴꽃차, 소카터, 카우슬립차, 산사나무 열매차까지. 여섯 가지 차의 이야기와 우리는 법을 담았어요.</p>
+            <button class="btn" type="button" data-doc="b">펼쳐 보기</button>
+          </div>
+        </article>
+      </div>
+      <button class="again" id="again" type="button">봉투 다시 보기</button>
+    </div>
+  </section>
+</main>
+
+<div class="reader" id="reader" role="dialog" aria-modal="true" aria-labelledby="rtitle" hidden>
+  <div class="bar">
+    <h2 id="rtitle">린덴꽃차 리플릿</h2>
+    <span class="count" id="count" aria-live="polite"></span>
+    <button class="ib" id="prev" type="button" aria-label="이전 쪽"><svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 L10 7.5 L15 12.5"/></svg></button>
+    <button class="ib" id="next" type="button" aria-label="다음 쪽"><svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7.5 L10 12.5 L15 7.5"/></svg></button>
+    <button class="ib" id="zoom" type="button" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.6 12.6 L17 17 M8.5 6 V11 M6 8.5 H11"/></svg><span>크게</span></button>
+    <button class="ib" id="close" type="button" aria-label="닫기"><svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5 L15 15 M15 5 L5 15"/></svg></button>
+  </div>
+  <div class="view" id="view" tabindex="0">
+    <p class="tip">페이지를 길게 누르면(PC에서는 오른쪽 클릭) 사진으로 저장할 수 있어요.</p>
+    <div class="pages" id="pages"></div>
+    <p class="end"><button class="ib" id="close2" type="button">닫기</button></p>
+  </div>
+</div>
+
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const scene = $('scene'), inside = $('inside'), hint = $('hint'), front = $('front'),
+        seal = $('seal'), skip = $('skip'), again = $('again'), letter = $('letter'), petals = $('petals');
+  const reader = $('reader'), rtitle = $('rtitle'), count = $('count'), view = $('view'),
+        pagesEl = $('pages'), zoomBtn = $('zoom');
+  const docs = {
+    a: { title: '린덴꽃차 리플릿', n: 8, w: 1600, h: 2263 },
+    b: { title: '루마니아 차 설명', n: 6, w: 1600, h: 2261 }
+  };
+  const pageSrc = (k, i) => `pages/${k}-${String(i + 1).padStart(2, '0')}.jpg`;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const hints = ['봉투를 눌러 뒤집어 보세요', '밀랍 봉인을 눌러 열어보세요'];
+  let step = 0, timers = [];
+
+  const wait = (ms, f) => timers.push(setTimeout(f, reduce ? 60 : ms));
+  const stop = () => { timers.forEach(clearTimeout); timers = []; };
+
+  function set(n) {
+    step = n;
+    scene.dataset.step = n;
+    hint.textContent = hints[n] || '';
+    scene.hidden = n > 2;
+    inside.hidden = n < 3;
+    if (n < 2) scene.classList.remove('leave');
+  }
+
+  function reveal() {
+    stop();
+    set(3);
+    scrollTo(0, 0);
+    letter.focus({ preventScroll: true });
+    Object.keys(docs).forEach(k => { new Image().src = pageSrc(k, 0); });
+  }
+
+  front.addEventListener('click', () => {
+    if (step !== 0) return;
+    set(1);
+    wait(950, () => seal.focus({ preventScroll: true }));
+  });
+
+  seal.addEventListener('click', () => {
+    if (step !== 1) return;
+    set(2);
+    wait(2350, () => scene.classList.add('leave'));
+    wait(2800, reveal);
+  });
+
+  skip.addEventListener('click', reveal);
+
+  again.addEventListener('click', () => {
+    stop();
+    set(0);
+    front.focus({ preventScroll: true });
+  });
+
+  const perf = (W, H, r) => {
+    const nx = Math.round(W / 8), ny = Math.round(H / 8), sx = W / nx, sy = H / ny;
+    let d = 'M0 0';
+    for (let k = 0; k < nx; k++) { const c = sx * (k + .5); d += `L${c - r} 0A${r} ${r} 0 0 0 ${c + r} 0`; }
+    d += `L${W} 0`;
+    for (let k = 0; k < ny; k++) { const c = sy * (k + .5); d += `L${W} ${c - r}A${r} ${r} 0 0 0 ${W} ${c + r}`; }
+    d += `L${W} ${H}`;
+    for (let k = nx - 1; k >= 0; k--) { const c = sx * (k + .5); d += `L${c + r} ${H}A${r} ${r} 0 0 0 ${c - r} ${H}`; }
+    d += `L0 ${H}`;
+    for (let k = ny - 1; k >= 0; k--) { const c = sy * (k + .5); d += `L0 ${c + r}A${r} ${r} 0 0 0 0 ${c - r}`; }
+    return d + 'Z';
+  };
+  const stampPath = perf(100, 124, 3);
+  document.querySelectorAll('.perf').forEach(p => p.setAttribute('d', stampPath));
+
+  petals.innerHTML = Array.from({ length: 12 }, (_, i) => {
+    const left = (i * 8.7 + (i % 3) * 5) % 100;
+    const size = 12 + (i * 5) % 12;
+    const dur = 16 + (i * 7) % 11;
+    const delay = -(i * 2.4);
+    const drift = (i % 2 ? 1 : -1) * (24 + i * 4);
+    return `<svg class="p" viewBox="0 0 20 20" style="left:${left}%;width:${size}px;height:${size}px;animation-duration:${dur}s;animation-delay:${delay}s;--x:${drift}px"><use href="#bloom" width="20" height="20"/></svg>`;
+  }).join('');
+
+  // In-page reader for the enclosed leaflets
+  let cur = null, opener = null, idx = 0, ticking = false;
+  const imgs = () => [...pagesEl.querySelectorAll('img')];
+
+  function showCount() {
+    count.textContent = cur ? `${idx + 1} / ${docs[cur].n}` : '';
+  }
+  function track() {
+    const top = view.getBoundingClientRect().top, mark = view.clientHeight * 0.35;
+    let i = 0;
+    imgs().forEach((im, j) => { if (im.getBoundingClientRect().top - top <= mark) i = j; });
+    if (i !== idx) { idx = i; showCount(); }
+  }
+  function go(n, smooth = true) {
+    const list = imgs();
+    const j = Math.max(0, Math.min(list.length - 1, n));
+    const target = list[j];
+    if (!target) return;
+    view.scrollTo({ top: target.offsetTop - 12, behavior: smooth && !reduce ? 'smooth' : 'auto' });
+    idx = j;
+    showCount();
+  }
+  function setZoom(on) {
+    const keep = idx;
+    view.classList.toggle('zoom', on);
+    zoomBtn.setAttribute('aria-pressed', String(on));
+    zoomBtn.querySelector('span').textContent = on ? '맞춤' : '크게';
+    go(keep, false);
+  }
+  function openReader(k, from) {
+    const d = docs[k];
+    if (!d) return;
+    cur = k; opener = from || null; idx = 0;
+    rtitle.textContent = d.title;
+    pagesEl.innerHTML = Array.from({ length: d.n }, (_, i) =>
+      `<img src="${pageSrc(k, i)}" width="${d.w}" height="${d.h}" alt="${d.title} ${i + 1}쪽" loading="${i < 2 ? 'eager' : 'lazy'}" decoding="async">`
+    ).join('');
+    reader.hidden = false;
+    document.documentElement.style.overflow = 'hidden';
+    view.classList.remove('zoom');
+    zoomBtn.setAttribute('aria-pressed', 'false');
+    zoomBtn.querySelector('span').textContent = '크게';
+    view.scrollTop = 0; view.scrollLeft = 0;
+    showCount();
+    view.focus({ preventScroll: true });
+  }
+  function closeReader() {
+    if (reader.hidden) return;
+    reader.hidden = true;
+    cur = null;
+    document.documentElement.style.overflow = '';
+    pagesEl.innerHTML = '';
+    if (opener) opener.focus({ preventScroll: true });
+  }
+
+  document.querySelectorAll('[data-doc]').forEach(b =>
+    b.addEventListener('click', () => openReader(b.dataset.doc, b)));
+  $('close').addEventListener('click', closeReader);
+  $('close2').addEventListener('click', closeReader);
+  $('prev').addEventListener('click', () => go(idx - 1));
+  $('next').addEventListener('click', () => go(idx + 1));
+  zoomBtn.addEventListener('click', () => setZoom(!view.classList.contains('zoom')));
+  view.addEventListener('scroll', () => {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(() => { ticking = false; track(); });
+  }, { passive: true });
+  reader.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { e.preventDefault(); closeReader(); return; }
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(idx + 1); return; }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(idx - 1); return; }
+    if (e.key === 'Tab') {
+      const f = [...reader.querySelectorAll('button, [tabindex="0"]')].filter(x => x.offsetParent);
+      const i = f.indexOf(document.activeElement);
+      if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); }
+      else if (!e.shiftKey && i === f.length - 1) { e.preventDefault(); f[0].focus(); }
+    }
+  });
+
+  const start = d => {
+    set(d && d.step === 1 ? 1 : d && d.step >= 2 ? 3 : 0);
+    if (step === 3 && d && d.doc) openReader(d.doc);
+  };
+  window.claude?.hot?.snapshot?.(() => ({ step: step >= 2 ? 3 : step, doc: cur }));
+  window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
+}
+</script>
+</body>
+</html>
